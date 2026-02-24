@@ -1,11 +1,11 @@
+<!-- index.html -->
 <!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="CV Digital estilo Harvard de Antonio Valenzuela. Perfil profesional, experiencia, proyectos, habilidades y enlaces de contacto." />
-  <title>Antonio Valenzuela | CV Digital (Harvard)</title>
-
+  <meta name="description" content="CV digital estilo Harvard de Yahir Valenzuela. Backend, bases de datos, proyectos y contacto." />
+  <title>Yahir Valenzuela | CV Digital (Harvard)</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 
@@ -27,6 +27,7 @@
         <a class="link link--primary" href="https://github.com/Antonio-valenzuela" target="_blank" rel="noreferrer">
           GitHub
         </a>
+
         <a class="link" href="#" id="btnCopyEmail" role="button" aria-label="Copiar correo">
           Copiar correo
         </a>
@@ -38,44 +39,52 @@
       <!-- Left: CV -->
       <main class="card card--pad" id="cvCard">
         <header class="header">
-          <!-- Cambia el src por tu foto/imagen en /assets -->
-          <img class="avatar" src="https://surl.li/hmjwkz" alt="Foto o avatar de Antonio Valenzuela" />
+          <!-- Reemplaza por tu imagen local si quieres: assets/foto.jpg -->
+          <img class="avatar" src="https://surl.li/hmjwkz" alt="Foto o avatar de Yahir Valenzuela" />
 
           <div class="titleblock">
-            <h1 class="h1">Antonio Valenzuela</h1>
+            <h1 class="h1">Yahir Valenzuela</h1>
             <p class="subtitle">
-              Estudiante de Ingeniería en Sistemas Computacionales · Backend / Bases de datos ·
-              Enfocado en construir software mantenible y listo para producción.
+              Estudiante de Ingeniería en Sistemas Computacionales · Backend + Bases de datos ·
+              Proyectos completos y entregables listos para repositorio.
             </p>
 
             <div class="meta" aria-label="Datos clave">
-              <span class="pill">📍 Zapopan, Jalisco (MX)</span>
-              <span class="pill">📧 <span id="emailText">antonio.valenzuela@mail.com</span></span>
-              <span class="pill">💼 Disponible para prácticas</span>
+              <span class="pill">📍 Zapopan, Jalisco, México</span>
+              <span class="pill">🎓 Ing. en Sistemas Computacionales</span>
+              <span class="pill">🧩 Backend + Bases de datos</span>
+              <span class="pill">💼 Prácticas / Junior Backend</span>
+              <span class="pill">📧 <span id="emailText">&lt;&lt;tu_correo@dominio.com&gt;&gt;</span></span>
             </div>
           </div>
         </header>
 
-        <!-- PERFIL -->
         <section class="section" id="perfil">
           <div class="section__title">
-            <h2>Perfil profesional</h2>
-            <small>Resumen ejecutivo</small>
+            <h2>Identidad profesional</h2>
+            <small>Harvard-style summary</small>
           </div>
 
-          <div class="item">
-            <p class="subtitle" style="margin:0">
-              Desarrollador en formación con enfoque en backend y bases de datos. Experiencia construyendo
-              aplicaciones CRUD, modelado entidad–relación, y despliegue básico con Git/Docker. Interés en
-              arquitectura limpia, optimización de consultas y buenas prácticas de ingeniería.
-            </p>
-          </div>
+          <article class="item">
+            <div class="item__top">
+              <div>
+                <p class="item__role">Yahir Valenzuela</p>
+                <p class="item__org">Zapopan, Jalisco, México · Ingeniería en Sistemas Computacionales</p>
+              </div>
+              <div class="item__date">Objetivo: Prácticas / Junior Backend</div>
+            </div>
+
+            <ul class="bullets">
+              <li><strong>Enfoque:</strong> Backend + bases de datos; diseño de modelos, normalización y consultas SQL.</li>
+              <li><strong>Experiencia práctica:</strong> proyectos completos (CRUD), control de versiones y entregables académicos.</li>
+              <li><strong>Interés:</strong> arquitectura limpia, optimización de consultas, despliegue básico y buenas prácticas.</li>
+            </ul>
+          </article>
         </section>
 
-        <!-- FORMACION -->
         <section class="section" id="formacion">
           <div class="section__title">
-            <h2>Formación académica</h2>
+            <h2>Education</h2>
             <small>Orden cronológico inverso</small>
           </div>
 
@@ -83,44 +92,59 @@
             <div class="item__top">
               <div>
                 <p class="item__role">Ingeniería en Sistemas Computacionales</p>
-                <p class="item__org">TecMM (Campus Zapopan) · México</p>
+                <p class="item__org">&lt;&lt;Tu institución&gt;&gt; · México</p>
               </div>
-              <div class="item__date">2023 – Presente</div>
+              <div class="item__date">&lt;&lt;Año inicio&gt;&gt; – Presente</div>
             </div>
+
             <ul class="bullets">
               <li><strong>Áreas:</strong> Backend, Bases de datos, Redes, Arquitectura de software.</li>
-              <li><strong>Enfoque:</strong> Proyectos académicos orientados a casos reales y entregables.</li>
+              <li><strong>Cursos relevantes:</strong> &lt;&lt;Curso 1&gt;&gt;, &lt;&lt;Curso 2&gt;&gt;, &lt;&lt;Curso 3&gt;&gt;.</li>
+              <li><strong>GPA:</strong> &lt;&lt;0.0&gt;&gt;/4.0 (Opcional)</li>
             </ul>
           </article>
         </section>
 
-        <!-- EXPERIENCIA (si no tienes formal, déjalo como proyectos aplicados) -->
         <section class="section" id="experiencia">
           <div class="section__title">
-            <h2>Experiencia</h2>
+            <h2>Experience</h2>
             <small>Proyectos aplicados / prácticas</small>
           </div>
 
           <article class="item">
             <div class="item__top">
               <div>
-                <p class="item__role">Desarrollo de aplicaciones y bases de datos (Académico)</p>
-                <p class="item__org">Proyectos TecMM · Zapopan</p>
+                <p class="item__role">Desarrollo de sistemas (Académico)</p>
+                <p class="item__org">C# / WinForms · MySQL · SQL</p>
               </div>
-              <div class="item__date">2024 – 2026</div>
+              <div class="item__date">2024 – Presente</div>
             </div>
             <ul class="bullets">
-              <li><strong>Implementación:</strong> CRUD, validaciones, estructura de carpetas y control de versiones.</li>
-              <li><strong>Datos:</strong> Diseño de tablas, consultas SQL, pruebas y ajustes de rendimiento.</li>
-              <li><strong>Entrega:</strong> Documentación y repositorios con commits claros (feat/style/fix).</li>
+              <li>Construir CRUDs completos en C# con MySQL, incluyendo validaciones y estructuras mantenibles.</li>
+              <li>Diseñar modelos E-R y convertir a modelo relacional, aplicando normalización para consistencia de datos.</li>
+              <li>Optimizar consultas SQL y flujos de captura/consulta para mejorar desempeño y legibilidad del código.</li>
+            </ul>
+          </article>
+
+          <article class="item">
+            <div class="item__top">
+              <div>
+                <p class="item__role">Desarrollo web y despliegue básico (Académico)</p>
+                <p class="item__org">Next.js · Prisma · PostgreSQL · Docker (básico)</p>
+              </div>
+              <div class="item__date">2025 – Presente</div>
+            </div>
+            <ul class="bullets">
+              <li>Desarrollar módulos web con Next.js integrando persistencia con Prisma y PostgreSQL.</li>
+              <li>Gestionar versiones con Git/GitHub y documentar entregables con commits claros.</li>
+              <li>Preparar despliegues básicos con variables de entorno y contenedores (Docker) para pruebas.</li>
             </ul>
           </article>
         </section>
 
-        <!-- PROYECTOS -->
         <section class="section" id="proyectos">
           <div class="section__title">
-            <h2>Proyectos</h2>
+            <h2>Projects</h2>
             <small>Impacto y reutilización</small>
           </div>
 
@@ -134,27 +158,12 @@
             </div>
             <ul class="bullets">
               <li><strong>Reutilizable:</strong> componentes UI (card, botones, chips) y temas (tokens CSS).</li>
-              <li><strong>Interactividad:</strong> cambio de tema y acciones rápidas (copiar correo, toggles).</li>
-              <li>
-                <strong>Link:</strong>
+              <li><strong>Interactividad:</strong> cambio de tema, toggle de intereses, copiar correo, mensaje hover.</li>
+              <li><strong>Link:</strong>
                 <a class="link link--ghost" href="https://github.com/Antonio-valenzuela/PW_TarjetaPersonal_ValenzuelaYahir" target="_blank" rel="noreferrer">
                   Ver repositorio
                 </a>
               </li>
-            </ul>
-          </article>
-
-          <article class="item">
-            <div class="item__top">
-              <div>
-                <p class="item__role">SistemaTesis (C# + MySQL)</p>
-                <p class="item__org">Gestión y seguimiento de tesis (Académico)</p>
-              </div>
-              <div class="item__date">2025 – 2026</div>
-            </div>
-            <ul class="bullets">
-              <li><strong>Reutilizable:</strong> capa de acceso a datos, validaciones y patrones CRUD.</li>
-              <li><strong>DB:</strong> consultas SQL, normalización, pruebas y consistencia de datos.</li>
             </ul>
           </article>
 
@@ -167,60 +176,63 @@
               <div class="item__date">2025 – 2026</div>
             </div>
             <ul class="bullets">
-              <li><strong>Reutilizable:</strong> estructura de API, modelos Prisma, jobs con colas (BullMQ).</li>
-              <li><strong>Ops:</strong> variables de entorno, scripts npm y despliegue básico.</li>
+              <li><strong>Stack:</strong> Next.js, Prisma y PostgreSQL para modelado y persistencia.</li>
+              <li><strong>Operación:</strong> variables de entorno, scripts npm y estructura de API.</li>
             </ul>
           </article>
         </section>
 
-        <!-- HABILIDADES -->
         <section class="section" id="habilidades">
           <div class="section__title">
-            <h2>Habilidades</h2>
-            <small>Técnicas y herramientas</small>
+            <h2>Skills & Interests</h2>
+            <small>Stack real usado</small>
           </div>
 
           <div class="chips" aria-label="Lista de habilidades">
-            <span class="chip">Backend</span>
             <span class="chip">C#</span>
-            <span class="chip">SQL / MySQL</span>
+            <span class="chip">WinForms</span>
+            <span class="chip">SQL</span>
+            <span class="chip">MySQL</span>
             <span class="chip">PostgreSQL</span>
+            <span class="chip">Modelado E-R</span>
+            <span class="chip">Normalización</span>
+            <span class="chip">Next.js</span>
+            <span class="chip">Prisma</span>
             <span class="chip">Git / GitHub</span>
             <span class="chip">HTML / CSS / JS</span>
             <span class="chip">Docker (básico)</span>
-            <span class="chip">Modelado ER</span>
+            <span class="chip">Ubuntu</span>
+            <span class="chip">Apache + PHP</span>
+            <span class="chip">Packet Tracer (VLAN)</span>
           </div>
         </section>
 
-        <!-- CERTIFICACIONES / RECONOCIMIENTOS (opcional) -->
         <section class="section" id="extras">
           <div class="section__title">
-            <h2>Certificaciones y reconocimientos</h2>
-            <small>Opcional</small>
+            <h2>Certifications</h2>
+            <small>Coloca solo certificados reales</small>
           </div>
 
           <article class="item">
             <div class="item__top">
               <div>
-                <p class="item__role">Por completar</p>
-                <p class="item__org">Agrega aquí cursos, insignias o reconocimientos reales</p>
+                <p class="item__role">&lt;&lt;Certificación 1&gt;&gt;</p>
+                <p class="item__org">&lt;&lt;Institución&gt;&gt; · &lt;&lt;Link evidencia (opcional)&gt;&gt;</p>
               </div>
-              <div class="item__date">—</div>
+              <div class="item__date">&lt;&lt;Mes/Año&gt;&gt;</div>
             </div>
             <ul class="bullets">
-              <li>Tip: coloca el nombre, institución, fecha y (si aplica) evidencia/enlace.</li>
+              <li>&lt;&lt;Descripción corta / habilidades validadas&gt;&gt;</li>
             </ul>
           </article>
         </section>
 
-        <div class="hovernote" id="hoverNote">
-          Tip: pasa el mouse por esta tarjeta. Puedes mostrar un mensaje dinámico para dar “personalidad profesional”.
-        </div>
+        <div class="hovernote" id="hoverNote" aria-live="polite"></div>
 
-        <p class="footer">© <span id="year"></span> Antonio Valenzuela · CV Digital estilo Harvard</p>
+        <p class="footer">© <span id="year"></span> Yahir Valenzuela · CV Digital estilo Harvard</p>
       </main>
 
-      <!-- Right: Personal card / quick profile -->
+      <!-- Right: quick profile -->
       <aside class="card card--pad profile-card" aria-label="Tarjeta personal">
         <div class="section__title" style="margin-top:0">
           <h2>Tarjeta personal</h2>
@@ -234,16 +246,18 @@
           </div>
 
           <div>
-            <p class="kv__label">Tecnologías clave</p>
-            <p class="kv__value">C#, SQL, Git, HTML/CSS/JS</p>
+            <p class="kv__label">Enfoque</p>
+            <p class="kv__value">Backend + Bases de datos</p>
           </div>
 
           <div>
-            <p class="kv__label">Enlace favorito</p>
+            <p class="kv__label">Links</p>
             <p class="kv__value">
-              <a class="link link--primary" href="https://github.com/Antonio-valenzuela" target="_blank" rel="noreferrer">
-                github.com/Antonio-valenzuela
-              </a>
+              <a class="link link--primary" href="<<tu_linkedin>>" target="_blank" rel="noreferrer">LinkedIn</a>
+              <span class="sep">·</span>
+              <a class="link link--primary" href="https://github.com/Antonio-valenzuela" target="_blank" rel="noreferrer">GitHub</a>
+              <span class="sep">·</span>
+              <a class="link link--primary" href="<<tu_portafolio>>" target="_blank" rel="noreferrer">Portafolio</a>
             </p>
           </div>
         </div>
@@ -261,27 +275,17 @@
 
         <div class="collapse" id="interesesBox">
           <ul class="bullets" style="margin-top:0">
-            <li>Programación backend y arquitectura</li>
+            <li>Arquitectura backend y buenas prácticas</li>
             <li>Bases de datos y optimización SQL</li>
             <li>DevOps básico (Docker / despliegues)</li>
-            <li>Redes (Packet Tracer, VLAN, etc.)</li>
+            <li>Redes (VLAN, direccionamiento, Packet Tracer)</li>
           </ul>
         </div>
 
         <hr class="hr" />
 
-        <div class="section__title" style="margin:0 0 10px">
-          <h2>Acciones</h2>
-          <small>Profesional</small>
-        </div>
-
-        <div class="actions" style="justify-content:flex-start">
-          <a class="link" href="mailto:antonio.valenzuela@mail.com">Enviar correo</a>
-          <a class="link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
-        </div>
-
-        <p class="subtitle" style="margin-top:14px">
-          Ajusta el correo, LinkedIn y el avatar en <strong>/assets</strong>. Mantén datos reales.
+        <p class="subtitle" style="margin:0">
+          Pega tu correo real y links en los placeholders para que “Copiar correo” funcione.
         </p>
       </aside>
     </div>
