@@ -6,127 +6,55 @@
 // 4) Copiar correo al portapapeles
 // 5) Año automático en el footer
 
-(() => {
-  const STORAGE_KEY = "cv_theme";
+// script.js
+// script.js
+const btnTheme = document.getElementById("btnTheme");
+const btnToggleIntereses = document.getElementById("btnToggleIntereses");
+const interesesBox = document.getElementById("interesesBox");
+const year = document.getElementById("year");
+const cvCard = document.getElementById("cvCard");
+const hoverNote = document.getElementById("hoverNote");
+const btnCopyEmail = document.getElementById("btnCopyEmail");
+const emailText = document.getElementById("emailText");
 
-  // Helpers
-  const $ = (sel, root = document) => root.querySelector(sel);
+let interesesVisible = true;
 
-  // Elements
-  const body = document.body;
-  const btnTheme = $("#btnTheme");
-  const btnToggleIntereses = $("#btnToggleIntereses");
-  const interesesBox = $("#interesesBox");
-  const cvCard = $("#cvCard");
-  const hoverNote = $("#hoverNote");
-  const yearEl = $("#year");
-  const btnCopyEmail = $("#btnCopyEmail");
-  const emailText = $("#emailText");
+year.textContent = String(new Date().getFullYear());
 
-  // ---- Año automático
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+// Tema claro/oscuro
+btnTheme.addEventListener("click", () => {
+  document.body.classList.toggle("theme-light");
+});
 
-  // ---- Tema (persistente)
-  const applyTheme = (theme) => {
-    body.classList.remove("theme-light", "theme-dark");
-    body.classList.add(theme);
+// Mostrar/ocultar intereses
+btnToggleIntereses.addEventListener("click", () => {
+  interesesVisible = !interesesVisible;
+  interesesBox.style.display = interesesVisible ? "block" : "none";
+  btnToggleIntereses.setAttribute("aria-expanded", String(interesesVisible));
+});
 
-    // Accesibilidad: actualiza texto del botón (opcional)
-    if (btnTheme) {
-      btnTheme.textContent = theme === "theme-dark" ? "Tema claro" : "Tema oscuro";
-      btnTheme.setAttribute(
-        "aria-label",
-        theme === "theme-dark" ? "Cambiar a tema claro" : "Cambiar a tema oscuro"
-      );
-    }
-  };
+// Mensaje dinámico hover
+cvCard.addEventListener("mouseenter", () => {
+  hoverNote.textContent = "Disponible para prácticas / puesto junior en desarrollo backend y bases de datos.";
+});
 
-  const savedTheme = localStorage.getItem(STORAGE_KEY);
-  if (savedTheme === "theme-dark" || savedTheme === "theme-light") {
-    applyTheme(savedTheme);
-  } else {
-    applyTheme("theme-light");
+cvCard.addEventListener("mouseleave", () => {
+  hoverNote.textContent = "";
+});
+
+// Copiar correo (solo si ya reemplazaste el placeholder)
+btnCopyEmail.addEventListener("click", (e) => {
+  e.preventDefault();
+
+  const email = (emailText?.textContent || "").trim();
+  const isPlaceholder = email.includes("<<") || email.includes(">>") || email.length < 6;
+
+  if (isPlaceholder) {
+    alert("Primero reemplaza <<tu_correo@dominio.com>> por tu correo real en index.html.");
+    return;
   }
 
-  if (btnTheme) {
-    btnTheme.addEventListener("click", () => {
-      const isDark = body.classList.contains("theme-dark");
-      const next = isDark ? "theme-light" : "theme-dark";
-      localStorage.setItem(STORAGE_KEY, next);
-      applyTheme(next);
-    });
-  }
-
-  // ---- Mostrar / ocultar intereses
-  if (btnToggleIntereses && interesesBox) {
-    const setExpanded = (expanded) => {
-      btnToggleIntereses.setAttribute("aria-expanded", String(expanded));
-      interesesBox.hidden = !expanded;
-
-      // Para animación suave con CSS (.collapse)
-      interesesBox.classList.toggle("is-collapsed", !expanded);
-      interesesBox.classList.toggle("is-expanded", expanded);
-    };
-
-    // Estado inicial: visible
-    setExpanded(true);
-
-    btnToggleIntereses.addEventListener("click", () => {
-      const expanded = btnToggleIntereses.getAttribute("aria-expanded") === "true";
-      setExpanded(!expanded);
-    });
-  }
-
-  // ---- Mensaje dinámico al hover en tarjeta CV
-  if (cvCard && hoverNote) {
-    const baseText =
-      "Tip: pasa el mouse por esta tarjeta. Puedes mostrar un mensaje dinámico para dar “personalidad profesional”.";
-    const hoverText =
-      "✅ Enfoque profesional: claridad, estructura Harvard y un diseño limpio para reclutadores.";
-
-    hoverNote.textContent = baseText;
-
-    cvCard.addEventListener("mouseenter", () => {
-      hoverNote.textContent = hoverText;
-      hoverNote.classList.add("is-active");
-    });
-
-    cvCard.addEventListener("mouseleave", () => {
-      hoverNote.textContent = baseText;
-      hoverNote.classList.remove("is-active");
-    });
-  }
-
-  // ---- Copiar correo
-  if (btnCopyEmail && emailText) {
-    btnCopyEmail.addEventListener("click", async (e) => {
-      e.preventDefault();
-      const email = (emailText.textContent || "").trim();
-      if (!email) return;
-
-      try {
-        await navigator.clipboard.writeText(email);
-        // Feedback discreto
-        const original = btnCopyEmail.textContent;
-        btnCopyEmail.textContent = "Copiado ✓";
-        btnCopyEmail.classList.add("is-success");
-
-        setTimeout(() => {
-          btnCopyEmail.textContent = original || "Copiar correo";
-          btnCopyEmail.classList.remove("is-success");
-        }, 1200);
-      } catch {
-        // Fallback: selección manual si clipboard no está disponible
-        const range = document.createRange();
-        range.selectNodeContents(emailText);
-        const sel = window.getSelection();
-        sel.removeAllRanges();
-        sel.addRange(range);
-
-        const original = btnCopyEmail.textContent;
-        btnCopyEmail.textContent = "Seleccionado";
-        setTimeout(() => (btnCopyEmail.textContent = original || "Copiar correo"), 1200);
-      }
-    });
-  }
-})();
+  navigator.clipboard.writeText(email)
+    .then(() => alert("Correo copiado ✅"))
+    .catch(() => alert("No se pudo copiar el correo. Intenta manualmente."));
+});
