@@ -1,30 +1,291 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tarjeta personal</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CV Digital estilo Harvard de Antonio Valenzuela. Perfil profesional, experiencia, proyectos, habilidades y enlaces de contacto." />
+  <title>Antonio Valenzuela | CV Digital (Harvard)</title>
 
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
 
-  <section class="card">
-    <!-- FOTO: link corto -->
-    <img class="avatar" src="https://surl.li/hmjwkz" alt="Foto de perfil">
+<body class="theme-light">
+  <div class="container">
 
-    <h1 class="name">Tu Nombre Aquí</h1>
-    <p class="role">Tu rol / carrera aquí</p>
+    <!-- Top bar -->
+    <div class="topbar">
+      <div class="brand">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <div class="brand__name">CV Digital</div>
+      </div>
 
-    <p class="bio">
-      Escribe aquí una breve descripción sobre ti (2–3 líneas).
-    </p>
+      <div class="actions">
+        <button class="btn btn--primary" id="btnTheme" type="button" aria-label="Cambiar tema claro/oscuro">
+          Cambiar tema
+        </button>
 
-    <div class="actions">
-      <a class="btn btn-primary" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn btn-secondary" href="mailto:correo@ejemplo.com">Correo</a>
+        <a class="link link--primary" href="https://github.com/Antonio-valenzuela" target="_blank" rel="noreferrer">
+          GitHub
+        </a>
+        <a class="link" href="#" id="btnCopyEmail" role="button" aria-label="Copiar correo">
+          Copiar correo
+        </a>
+      </div>
     </div>
-  </section>
+
+    <!-- Main grid -->
+    <div class="grid">
+      <!-- Left: CV -->
+      <main class="card card--pad" id="cvCard">
+        <header class="header">
+          <!-- Cambia el src por tu foto/imagen en /assets -->
+          <img class="avatar" src="https://surl.li/hmjwkz" alt="Foto o avatar de Antonio Valenzuela" />
+
+          <div class="titleblock">
+            <h1 class="h1">Antonio Valenzuela</h1>
+            <p class="subtitle">
+              Estudiante de Ingeniería en Sistemas Computacionales · Backend / Bases de datos ·
+              Enfocado en construir software mantenible y listo para producción.
+            </p>
+
+            <div class="meta" aria-label="Datos clave">
+              <span class="pill">📍 Zapopan, Jalisco (MX)</span>
+              <span class="pill">📧 <span id="emailText">antonio.valenzuela@mail.com</span></span>
+              <span class="pill">💼 Disponible para prácticas</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- PERFIL -->
+        <section class="section" id="perfil">
+          <div class="section__title">
+            <h2>Perfil profesional</h2>
+            <small>Resumen ejecutivo</small>
+          </div>
+
+          <div class="item">
+            <p class="subtitle" style="margin:0">
+              Desarrollador en formación con enfoque en backend y bases de datos. Experiencia construyendo
+              aplicaciones CRUD, modelado entidad–relación, y despliegue básico con Git/Docker. Interés en
+              arquitectura limpia, optimización de consultas y buenas prácticas de ingeniería.
+            </p>
+          </div>
+        </section>
+
+        <!-- FORMACION -->
+        <section class="section" id="formacion">
+          <div class="section__title">
+            <h2>Formación académica</h2>
+            <small>Orden cronológico inverso</small>
+          </div>
+
+          <article class="item">
+            <div class="item__top">
+              <div>
+                <p class="item__role">Ingeniería en Sistemas Computacionales</p>
+                <p class="item__org">TecMM (Campus Zapopan) · México</p>
+              </div>
+              <div class="item__date">2023 – Presente</div>
+            </div>
+            <ul class="bullets">
+              <li><strong>Áreas:</strong> Backend, Bases de datos, Redes, Arquitectura de software.</li>
+              <li><strong>Enfoque:</strong> Proyectos académicos orientados a casos reales y entregables.</li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- EXPERIENCIA (si no tienes formal, déjalo como proyectos aplicados) -->
+        <section class="section" id="experiencia">
+          <div class="section__title">
+            <h2>Experiencia</h2>
+            <small>Proyectos aplicados / prácticas</small>
+          </div>
+
+          <article class="item">
+            <div class="item__top">
+              <div>
+                <p class="item__role">Desarrollo de aplicaciones y bases de datos (Académico)</p>
+                <p class="item__org">Proyectos TecMM · Zapopan</p>
+              </div>
+              <div class="item__date">2024 – 2026</div>
+            </div>
+            <ul class="bullets">
+              <li><strong>Implementación:</strong> CRUD, validaciones, estructura de carpetas y control de versiones.</li>
+              <li><strong>Datos:</strong> Diseño de tablas, consultas SQL, pruebas y ajustes de rendimiento.</li>
+              <li><strong>Entrega:</strong> Documentación y repositorios con commits claros (feat/style/fix).</li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section class="section" id="proyectos">
+          <div class="section__title">
+            <h2>Proyectos</h2>
+            <small>Impacto y reutilización</small>
+          </div>
+
+          <article class="item">
+            <div class="item__top">
+              <div>
+                <p class="item__role">Tarjeta Personal (HTML/CSS/JS)</p>
+                <p class="item__org">Repositorio: PW_TarjetaPersonal_ValenzuelaYahir</p>
+              </div>
+              <div class="item__date">Feb 2026</div>
+            </div>
+            <ul class="bullets">
+              <li><strong>Reutilizable:</strong> componentes UI (card, botones, chips) y temas (tokens CSS).</li>
+              <li><strong>Interactividad:</strong> cambio de tema y acciones rápidas (copiar correo, toggles).</li>
+              <li>
+                <strong>Link:</strong>
+                <a class="link link--ghost" href="https://github.com/Antonio-valenzuela/PW_TarjetaPersonal_ValenzuelaYahir" target="_blank" rel="noreferrer">
+                  Ver repositorio
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="item">
+            <div class="item__top">
+              <div>
+                <p class="item__role">SistemaTesis (C# + MySQL)</p>
+                <p class="item__org">Gestión y seguimiento de tesis (Académico)</p>
+              </div>
+              <div class="item__date">2025 – 2026</div>
+            </div>
+            <ul class="bullets">
+              <li><strong>Reutilizable:</strong> capa de acceso a datos, validaciones y patrones CRUD.</li>
+              <li><strong>DB:</strong> consultas SQL, normalización, pruebas y consistencia de datos.</li>
+            </ul>
+          </article>
+
+          <article class="item">
+            <div class="item__top">
+              <div>
+                <p class="item__role">Juridico-Radar (Next.js + Prisma + PostgreSQL)</p>
+                <p class="item__org">Monitoreo / agregación de información (Académico)</p>
+              </div>
+              <div class="item__date">2025 – 2026</div>
+            </div>
+            <ul class="bullets">
+              <li><strong>Reutilizable:</strong> estructura de API, modelos Prisma, jobs con colas (BullMQ).</li>
+              <li><strong>Ops:</strong> variables de entorno, scripts npm y despliegue básico.</li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="section" id="habilidades">
+          <div class="section__title">
+            <h2>Habilidades</h2>
+            <small>Técnicas y herramientas</small>
+          </div>
+
+          <div class="chips" aria-label="Lista de habilidades">
+            <span class="chip">Backend</span>
+            <span class="chip">C#</span>
+            <span class="chip">SQL / MySQL</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">Git / GitHub</span>
+            <span class="chip">HTML / CSS / JS</span>
+            <span class="chip">Docker (básico)</span>
+            <span class="chip">Modelado ER</span>
+          </div>
+        </section>
+
+        <!-- CERTIFICACIONES / RECONOCIMIENTOS (opcional) -->
+        <section class="section" id="extras">
+          <div class="section__title">
+            <h2>Certificaciones y reconocimientos</h2>
+            <small>Opcional</small>
+          </div>
+
+          <article class="item">
+            <div class="item__top">
+              <div>
+                <p class="item__role">Por completar</p>
+                <p class="item__org">Agrega aquí cursos, insignias o reconocimientos reales</p>
+              </div>
+              <div class="item__date">—</div>
+            </div>
+            <ul class="bullets">
+              <li>Tip: coloca el nombre, institución, fecha y (si aplica) evidencia/enlace.</li>
+            </ul>
+          </article>
+        </section>
+
+        <div class="hovernote" id="hoverNote">
+          Tip: pasa el mouse por esta tarjeta. Puedes mostrar un mensaje dinámico para dar “personalidad profesional”.
+        </div>
+
+        <p class="footer">© <span id="year"></span> Antonio Valenzuela · CV Digital estilo Harvard</p>
+      </main>
+
+      <!-- Right: Personal card / quick profile -->
+      <aside class="card card--pad profile-card" aria-label="Tarjeta personal">
+        <div class="section__title" style="margin-top:0">
+          <h2>Tarjeta personal</h2>
+          <small>Contacto rápido</small>
+        </div>
+
+        <div class="kv">
+          <div>
+            <p class="kv__label">Rol objetivo</p>
+            <p class="kv__value">Practicante / Junior Backend</p>
+          </div>
+
+          <div>
+            <p class="kv__label">Tecnologías clave</p>
+            <p class="kv__value">C#, SQL, Git, HTML/CSS/JS</p>
+          </div>
+
+          <div>
+            <p class="kv__label">Enlace favorito</p>
+            <p class="kv__value">
+              <a class="link link--primary" href="https://github.com/Antonio-valenzuela" target="_blank" rel="noreferrer">
+                github.com/Antonio-valenzuela
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <hr class="hr" />
+
+        <div class="section__title" style="margin:0 0 10px">
+          <h2>Intereses</h2>
+          <small>
+            <button class="btn" id="btnToggleIntereses" type="button" aria-expanded="true">
+              Ocultar / mostrar
+            </button>
+          </small>
+        </div>
+
+        <div class="collapse" id="interesesBox">
+          <ul class="bullets" style="margin-top:0">
+            <li>Programación backend y arquitectura</li>
+            <li>Bases de datos y optimización SQL</li>
+            <li>DevOps básico (Docker / despliegues)</li>
+            <li>Redes (Packet Tracer, VLAN, etc.)</li>
+          </ul>
+        </div>
+
+        <hr class="hr" />
+
+        <div class="section__title" style="margin:0 0 10px">
+          <h2>Acciones</h2>
+          <small>Profesional</small>
+        </div>
+
+        <div class="actions" style="justify-content:flex-start">
+          <a class="link" href="mailto:antonio.valenzuela@mail.com">Enviar correo</a>
+          <a class="link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+
+        <p class="subtitle" style="margin-top:14px">
+          Ajusta el correo, LinkedIn y el avatar en <strong>/assets</strong>. Mantén datos reales.
+        </p>
+      </aside>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
